@@ -3,7 +3,7 @@ Welcome to the Embedded_Interview wiki!
 Here is all the interview topics for embedded software engineers
 
 General Computer Science Topics
-- [Computer Architecture](./Computer_Architecture.md)
+- [Computer Architecture](Computer Architecture)
 - [Operating System](./Operating_System.md)
 - [Compiler Construction](./Compiler_Construction.md)
 - [Computer Networks](./Computer_Networks.md)
