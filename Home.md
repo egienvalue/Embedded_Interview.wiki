@@ -4,25 +4,25 @@ Here is all the interview topics for embedded software engineers
 
 General Computer Science Topics
 - [Computer Architecture](Computer_Architecture)
-- [Operating System](./Operating_System.md)
-- [Compiler Construction](./Compiler_Construction.md)
-- [Computer Networks](./Computer_Networks.md)
+- [Operating System](Operating_System)
+- [Compiler Construction](Compiler_Construction)
+- [Computer Networks](Computer_Networks)
 
 
 Embedded System
-- [Micro Controller](./Micro_Controller.md)
-- [Embeeded C](./Embedded_C.md)
-- [Linux Kernel](./Linux_Kernel.md)
-- [TI RTOS](./TI_RTOS.md)
-- [Free RTOS](./Free_RTOS.md)
+- [Micro Controller](Micro_Controller)
+- [Embeeded C](Embedded_C)
+- [Linux Kernel](Linux_Kernel)
+- [TI RTOS](TI_RTOS)
+- [Free RTOS](Free_RTOS)
 
 Bluetooth Communication
-- [Bluetooth Low Energy](./Bluetooth_Low_Energy.md)
-- [Bluetooth Mesh](./Bluetooth_Mesh.md)
+- [Bluetooth Low Energy](Bluetooth_Low_Energy)
+- [Bluetooth Mesh](Bluetooth_Mesh)
 
 Programming Language
-- [C++](./Cplusplus.md) 
+- [C++](Cplusplus) 
 
 
 All topics
-- [Embedded Topics](./EmbeddedTopics.md)
+- [Embedded Topics](EmbeddedTopics)
